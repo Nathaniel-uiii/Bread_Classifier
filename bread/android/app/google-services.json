@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "321385327948",
+    "project_id": "palco-bread-recognition",
+    "storage_bucket": "palco-bread-recognition.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:321385327948:android:71303c149a1c8f2252f3e9",
+        "android_client_info": {
+          "package_name": "com.example.bread"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeQFtkQ5LiUjzUnvFXcvTgc0ZA_qRN5fQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
